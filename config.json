@@ -697,6 +697,36 @@
         "prerequisites": [],
         "difficulty": 10
       }
+    ],
+    "foregone": [
+      "baffling-birthdays",
+      "bank-account",
+      "binary-search-tree",
+      "circular-buffer",
+      "dnd-character",
+      "dot-dsl",
+      "error-handling",
+      "flatten-array",
+      "forth",
+      "grade-school",
+      "grep",
+      "ledger",
+      "lens-person",
+      "linked-list",
+      "markdown",
+      "paasio",
+      "piecing-it-together",
+      "pov",
+      "react",
+      "relative-distance",
+      "rest-api",
+      "robot-name",
+      "satellite",
+      "sgf-parsing",
+      "simple-linked-list",
+      "split-second-stopwatch",
+      "tree-building",
+      "zipper"
     ]
   },
   "key_features": [
