@@ -594,6 +594,14 @@
         "difficulty": 6
       },
       {
+        "slug": "rational-numbers",
+        "name": "Rational Numbers",
+        "uuid": "16c2974c-9743-47bb-bdd0-18f681381c68",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 6
+      },
+      {
         "slug": "robot-simulator",
         "name": "Robot Simulator",
         "uuid": "6fc65865-1e9b-48d7-a2c6-6f50bea3b094",
