@@ -7,7 +7,7 @@ def rail_lengths (rails: i64) (n: i64): [rails]i64 =
   in
     lengths
 
-def rail_offsets (rails: i64) (n: i64): [rails]i64 =
+def rail_offsets (rails: i64) (n: i64): *[rails]i64 =
   let lengths = rail_lengths rails n
   let (offsets, _) = loop (offsets, acc) = (replicate rails 0, 0) for rail in 0..<rails do
     (offsets with [rail] = acc, acc + lengths[rail])

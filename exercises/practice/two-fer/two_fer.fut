@@ -1,1 +1,1 @@
-def two_fer (name: []u8): []u8 = ???
+def two_fer [n] (name: [n]u8): []u8 = ???
