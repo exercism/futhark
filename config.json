@@ -186,6 +186,14 @@
         "difficulty": 3
       },
       {
+        "slug": "pascals-triangle",
+        "name": "Pascal's Triangle",
+        "uuid": "cb32aced-c827-4a1e-adb3-440774275f00",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 3
+      },
+      {
         "slug": "phone-number",
         "name": "Phone Number",
         "uuid": "65e3f2a3-861a-4ce3-a1f3-0e30fed0d6a9",
