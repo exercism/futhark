@@ -1,3 +1,3 @@
-def two_fer (name: []u8): []u8 =
+def two_fer [n] (name: [n]u8): []u8 =
   let name = if null name then "you" else name
   in "One for " ++ name ++ ", one for me."
