@@ -1,0 +1,3 @@
+require {
+  github.com/diku-dk/sorts 0.7.3 #b2b6f8803d36650cdc08bcd68432005915bb8e57
+}
