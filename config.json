@@ -482,6 +482,14 @@
         "difficulty": 5
       },
       {
+        "slug": "palindrome-products",
+        "name": "Palindrome Products",
+        "uuid": "eee2320f-c239-40a1-a2ce-3b80da956868",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 5
+      },
+      {
         "slug": "proverb",
         "name": "Proverb",
         "uuid": "901faf71-670a-4a8a-b948-e7df0b8ed248",
