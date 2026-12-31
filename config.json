@@ -74,6 +74,14 @@
         "difficulty": 2
       },
       {
+        "slug": "resistor-color",
+        "name": "Resistor Color",
+        "uuid": "ff554013-d9a9-4fe4-83e2-0fafe504e803",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 2
+      },
+      {
         "slug": "reverse-string",
         "name": "Reverse String",
         "uuid": "9b97b6c3-ef2b-4f90-a485-8dd98375076f",
@@ -210,25 +218,9 @@
         "difficulty": 3
       },
       {
-        "slug": "resistor-color",
-        "name": "Resistor Color",
-        "uuid": "ff554013-d9a9-4fe4-83e2-0fafe504e803",
-        "practices": [],
-        "prerequisites": [],
-        "difficulty": 3
-      },
-      {
         "slug": "resistor-color-duo",
         "name": "Resistor Color Duo",
         "uuid": "e4b8a28c-56e7-4fec-9fe9-d52902743153",
-        "practices": [],
-        "prerequisites": [],
-        "difficulty": 3
-      },
-      {
-        "slug": "resistor-color-trio",
-        "name": "Resistor Color Trio",
-        "uuid": "d7cb1f1e-0db4-4f50-ac36-8b5ec07ab04a",
         "practices": [],
         "prerequisites": [],
         "difficulty": 3
@@ -386,6 +378,14 @@
         "difficulty": 4
       },
       {
+        "slug": "resistor-color-trio",
+        "name": "Resistor Color Trio",
+        "uuid": "d7cb1f1e-0db4-4f50-ac36-8b5ec07ab04a",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 4
+      },
+      {
         "slug": "roman-numerals",
         "name": "Roman Numerals",
         "uuid": "eb574196-784b-4da5-ac15-b763d8108abd",
@@ -501,6 +501,14 @@
         "slug": "proverb",
         "name": "Proverb",
         "uuid": "901faf71-670a-4a8a-b948-e7df0b8ed248",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 5
+      },
+      {
+        "slug": "resistor-color-tolerance",
+        "name": "Resistor Color Tolerance",
+        "uuid": "4023e1ad-6bac-4f7b-af00-19cf1f91a4be",
         "practices": [],
         "prerequisites": [],
         "difficulty": 5
