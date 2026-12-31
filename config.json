@@ -418,6 +418,14 @@
         "difficulty": 4
       },
       {
+        "slug": "strain",
+        "name": "Strain",
+        "uuid": "c0730731-f7bb-4dc0-aef3-038a15f41f64",
+        "practices": [],
+        "prerequisites": [],
+        "difficulty": 4
+      },
+      {
         "slug": "transpose",
         "name": "Transpose",
         "uuid": "7e710cec-4e92-4aac-87ca-eb9f6af5b334",
